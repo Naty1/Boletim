@@ -1,0 +1,62 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<div class="container">
+  <h1>Média PPI</h1>
+
+  <!-- Card dos Bimestres -->
+  <div class="card p-3 mb-4" style="background-color: #ffe6f0; border-radius: 15px;">
+    <div class="row g-3">
+      <div class="col-md-3">
+        <label for="b1">Bim 1</label>
+        <input id="b1" type="number" #b1 class="form-control">
+      </div>
+      <div class="col-md-3">
+        <label for="b2">Bim 2</label>
+        <input id="b2" type="number" #b2 class="form-control">
+      </div>
+      <div class="col-md-3">
+        <label for="b3">Bim 3</label>
+        <input id="b3" type="number" #b3 class="form-control">
+      </div>
+      <div class="col-md-3">
+        <label for="b4">Bim 4</label>
+        <input id="b4" type="number" #b4 class="form-control">
+      </div>
+    </div>
+  </div>
+
+  <!-- Card da Avaliação Final -->
+  <div class="card p-3 mb-4" style="background-color: #ffe6f0; border-radius: 15px;">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label for="final">Avaliação Final</label>
+        <input id="final" type="number" #final class="form-control">
+      </div>
+    </div>
+  </div>
+
+  <!-- Botões -->
+  <div class="d-flex gap-3 mb-4">
+    <button type="button" class="btn btn-info flex-fill"
+            (click)="calcularMediaParcial(+b1.value, +b2.value, +b3.value, +b4.value)">
+      Calcular Média Parcial
+    </button>
+    <button type="button" class="btn btn-success flex-fill"
+            (click)="calcularMediaFinal(+final.value)">
+      Calcular Média Final
+    </button>
+  </div>
+
+  <!-- Resultados -->
+  <div class="alert alert-primary" *ngIf="mediaParcial !== undefined">
+    <strong>Média Parcial:</strong> {{ mediaParcial }}
+  </div>
+
+  <div class="alert alert-success" *ngIf="mediaFinal !== undefined">
+    <strong>Média Final:</strong> {{ mediaFinal }}
+  </div>
+
+  <div class="alert alert-warning" *ngIf="mediaParcial !== undefined || mediaFinal !== undefined">
+    <strong>Situação:</strong> {{ situacao }}
+  </div>
+</div>

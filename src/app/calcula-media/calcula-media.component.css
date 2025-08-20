@@ -1,0 +1,92 @@
+/* Container principal */
+.container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffe6f0; /* rosa claro */
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #d63384; /* rosa mais forte */
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Labels */
+label {
+  font-weight: 500;
+  color: #6f1d4f;
+}
+
+/* Inputs */
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #d63384;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #ff85b3;
+  box-shadow: 0 0 5px #ff85b3;
+}
+
+/* Botões */
+button {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.btn-info {
+  background-color: #ff85b3;
+  color: white;
+}
+
+button.btn-info:hover {
+  background-color: #ff4da6;
+}
+
+button.btn-success {
+  background-color: #d63384;
+  color: white;
+}
+
+button.btn-success:hover {
+  background-color: #a61d63;
+}
+
+/* Alertas */
+.alert {
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+/* Alertas de cores diferentes */
+.alert-primary {
+  background-color: #ffd6e8;
+  color: #6f1d4f;
+}
+
+.alert-warning {
+  background-color: #fff0f6;
+  color: #b03a59;
+}
+
+.alert-secondary {
+  background-color: #ffe6f0;
+  color: #842029;
+}
